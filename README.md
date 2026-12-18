@@ -18,13 +18,13 @@ A plain, fast Start menu for Windows 11. No drivers, no services, nothing inject
 
 `C#` `Windows`
 
-### [haykbaroyan.com](https://github.com/hayk-baroyan/haykbaroyan.com)
+### [haykbaroyan.com](https://haykbaroyan.com)
 
 My personal site, and also my hands-on DevOps project: Cloudflare, a DigitalOcean server, Docker and a reverse proxy, set up by hand instead of a one-click host.
 
 `TypeScript` `Docker` `Cloudflare`
 
-### [Digital Dust Library](https://github.com/hayk-baroyan/DigitalDustLibrary) *(in progress)*
+### [Digital Dust Library](https://digitaldustlibrary.com) *(in progress)*
 
 A long-form blog about tech, psychology and software development, with its own admin panel and a .NET API.
 
