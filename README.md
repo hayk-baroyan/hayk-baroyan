@@ -18,7 +18,7 @@ A plain, fast Start menu for Windows 11. No drivers, no services, nothing inject
 
 `C#` `Windows`
 
-### [Tidefolio](https://haykbaroyan.com/projects/tidefolio)
+### [Tidefolio](https://github.com/hayk-baroyan/tidefolio-showcase)
 
 A personal Windows app that puts stocks, funds, deposits, bonds, property and loans from several brokers and banks in one place, and keeps the data on your own computer. The code is private, so the link goes to a case study.
 
