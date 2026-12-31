@@ -18,6 +18,18 @@ A plain, fast Start menu for Windows 11. No drivers, no services, nothing inject
 
 `C#` `Windows`
 
+### [Tidefolio](https://haykbaroyan.com/projects/tidefolio)
+
+A personal Windows app that puts stocks, funds, deposits, bonds, property and loans from several brokers and banks in one place, and keeps the data on your own computer. The code is private, so the link goes to a case study.
+
+`Tauri` `Rust` `React` `TypeScript`
+
+### [Coral Ember](https://github.com/hayk-baroyan/coral-ember)
+
+A warm dark theme for VS Code, with coral accents and calm syntax colors. Free on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=haykb.coral-ember-theme).
+
+`VS Code` `Theme design`
+
 ### [haykbaroyan.com](https://haykbaroyan.com)
 
 My personal site, and also my hands-on DevOps project: Cloudflare, a DigitalOcean server, Docker and a reverse proxy, set up by hand instead of a one-click host.
@@ -34,10 +46,10 @@ A long-form blog about tech, psychology and software development, with its own a
 
 - **Front end:** React, Angular, JavaScript, TypeScript, Vite, Tailwind
 - **Back end:** C#, ASP.NET Core, Python, FastAPI, PostgreSQL
+- **Desktop:** C# / WPF, Tauri, Rust
 - **AI:** Hugging Face models, Claude API, multimodal detection pipelines
 - **Infra:** Docker, Cloudflare, DigitalOcean, GitHub Actions
 
 ## Find me
 
-[haykbaroyan.com](https://haykbaroyan.com)
-<!-- Add your LinkedIn link here, e.g.: · [LinkedIn](https://www.linkedin.com/in/your-handle) -->
+[haykbaroyan.com](https://haykbaroyan.com) · [LinkedIn](https://www.linkedin.com/in/hayk-baroyan-560027170/)
