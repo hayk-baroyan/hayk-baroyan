@@ -14,7 +14,7 @@ Detects AI-generated images, audio and video. A Python service runs an ensemble 
 
 ### [PlainStart](https://github.com/hayk-baroyan/PlainStart)
 
-A plain, fast Start menu for Windows 11. No drivers, no services, nothing injected into Explorer.
+A plain, fast Start menu for Windows 11. No drivers, no services, nothing injected into Explorer. Free on the [Microsoft Store](https://apps.microsoft.com/detail/9MVGRHZLH4LT).
 
 `C#` `Windows`
 
